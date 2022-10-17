@@ -4,8 +4,8 @@
 
 store = {
   session: {},
-  spots: {
-    allSpots: {
+    spots: {
+      allSpots: {
       [spotId]: {
         spotData,
       },
