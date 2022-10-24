@@ -1,6 +1,7 @@
 # Redux State Shape
 
 store = {
+<br>
   session: {},
   spots: {
     allSpots: {
