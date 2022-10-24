@@ -1,6 +1,6 @@
-# Current Redux State Shape
+# Redux State Shape
 
-`store = {
+store = {
   session: {},
   spots: {
     allSpots: {
@@ -55,4 +55,4 @@
       },
     },
   },
-};`
+};
