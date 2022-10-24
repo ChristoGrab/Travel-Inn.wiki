@@ -6,4 +6,4 @@ Welcome to the Travel-Inn wiki.  Travel-Inn is an AirBnB clone using Express and
 
 ## [Roadmap](https://github.com/ChristoGrab/AirBnB-Project/wiki/Roadmap)
 
-## [Database Schema]
+## [Database Schema](https://github.com/ChristoGrab/AirBnB-Project/wiki/Database-Schema)
