@@ -3,6 +3,7 @@
 store = {
 <br>
   session: {},
+<br>
   spots: {
     allSpots: {
       [spotId]: {
