@@ -1,6 +1,6 @@
 # Roadmap
 
-Included here is a list of currently planned features.  The list is not exhaustive, and new features may be added with time.
+Included here is a list of currently planned features that have not yet been implemented.  The list is not exhaustive, and new features may be added to it with time.
 
 ## Reviews
 * Edit an existing Review
