@@ -1,60 +1,77 @@
 # Redux State Shape
 
+## Session state
+
 ```
-store = {
-  session: {},
-  spots: {
-    allSpots: {
-      [spotId]: {
+session: {
+  user: {}
+}
+```
+
+## Spots state
+
+```
+spots: {
+  allSpots: {
+    [spotId]: {
+      spotData,
+    },
+  },
+  singleSpot: {
+    spotData,
+    SpotImages: [imagesData],
+    Owner: {
+      ownerData,
+    },
+  },
+}
+```
+
+## Reviews state
+
+```
+reviews: {
+  spot: {
+    [reviewId]: {
+      reviewData,
+      User: {
+        userData,
+      },
+      ReviewImages: [imagesData],
+    },
+    optionalOrderedList: [],
+  },
+  user: {
+    [reviewId]: {
+      reviewData,
+      User: {
+        userData,
+      },
+      Spot: {
+        spotData,
+      },
+      ReviewImages: [imagesData],
+    },
+  },
+}
+```
+
+## Bookings state
+
+```
+bookings: {
+  user: {
+    [bookingId]: {
+      bookingData,
+      Spot: {
         spotData,
       },
     },
-    singleSpot: {
-      spotData,
-      SpotImages: [imagesData],
-      Owner: {
-        ownerData,
-      },
+  },
+  spot: {
+    [bookingId]: {
+      bookingData,
     },
   },
-  reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
-    },
-    user: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        Spot: {
-          spotData,
-        },
-        ReviewImages: [imagesData],
-      },
-    },
-  },
-  bookings: {
-    user: {
-      [bookingId]: {
-        bookingData,
-        Spot: {
-          spotData,
-        },
-      },
-    },
-    spot: {
-      [bookingId]: {
-        bookingData,
-      },
-    },
-  },
-};
+}
 ```
